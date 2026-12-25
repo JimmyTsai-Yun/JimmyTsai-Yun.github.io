@@ -25,6 +25,48 @@ title: 蔡承耘 Jimmy Tsai
 
   <hr class="about-divider">
 
+  <h2 class="about-section-title" id="projects">selected projects</h2>
+  <div class="projects">
+    <article class="project-item">
+      <h3 class="project-title">Floor Plan Generation from iPhone Video</h3>
+      <div class="project-meta">May 2023</div>
+      <ul class="project-metrics">
+        <li><strong>iPhone video</strong> in, vector 2D floor plan out</li>
+      </ul>
+      <p class="project-desc">
+        A low-cost way to get a 2D floor plan of an indoor space without a laser scanner. I reconstruct a dense 3D point cloud from iPhone video with Structure-from-Motion in COLMAP, then extract wall segments with RANSAC and the Hough Transform and export them as a vector floor plan.
+      </p>
+      <div class="project-tools">COLMAP · Structure-from-Motion · RANSAC · Hough Transform</div>
+    </article>
+    <article class="project-item">
+      <h3 class="project-title">RGB-D and LiDAR Fusion for SLAM</h3>
+      <div class="project-meta">NTUCE-NCREE AI Research Center &mdash; Summer 2022</div>
+      <ul class="project-metrics">
+        <li><strong>20 m</strong> effective range</li>
+        <li><strong>4×</strong> the range of RGB-D alone</li>
+      </ul>
+      <p class="project-desc">
+        RGB-D cameras capture texture but lose depth accuracy with distance, while LiDAR reaches further without color. I benchmarked both sensors on SLAM tasks, then built a fusion pipeline that extends the effective range while keeping RGB texture and IMU odometry.
+      </p>
+      <div class="project-tools">ROS · RTAB-Map · LiDAR · RGB-D · IMU</div>
+    </article>
+    <article class="project-item">
+      <h3 class="project-title">Multi-camera 3D Localization and Tracking</h3>
+      <div class="project-meta">Stony Brook University &mdash; Feb&ndash;Aug 2025</div>
+      <ul class="project-metrics">
+        <li><strong>~120 → ~35 ms</strong> inference latency</li>
+        <li><strong>4</strong> cameras in the setup</li>
+      </ul>
+      <p class="project-desc">
+        Workers in a factory wear similar uniforms, so appearance alone often confuses one person with another across cameras. I reproduced a CVPR Workshop 2024 framework that checks matches against epipolar and homography constraints before using appearance features, and estimates each person's 3D position. I built a virtual factory in Unity to generate labeled data, and optimized inference with TensorRT.
+      </p>
+      <div class="project-tools">Multi-view geometry · YOLOv8 · Re-ID · TensorRT · Unity</div>
+      <a class="project-link" href="{{ '/2026-03-29-multi-camera-tracking-intro/' | relative_url }}">Read the write-up (in Chinese)</a>
+    </article>
+  </div>
+
+  <hr class="about-divider">
+
   <h2 class="about-section-title"><a href="#news" style="color: inherit;">news</a></h2>
   <div class="news-table">
     <table class="table table-sm table-borderless">
@@ -69,7 +111,7 @@ title: 蔡承耘 Jimmy Tsai
           <div class="pub-authors">Cheng-Yun Tsai, Mik Wanul Khosiin, Jacob J. Lin, Chuin-Shan Chen</div>
           <div class="pub-venue">Automation in Construction (SCI) &mdash; November 2025</div>
           <div class="pub-desc">
-            A framework that jointly recognizes individual actions, identifies collaborating crews, and infers site-level activities on construction sites. We model workers as nodes in a graph and combine GNN with self-attention to fuse visual and spatial cues, achieving an overall F1 score of 70.31% on rebar, formwork, and concrete operations.
+            A framework that jointly recognizes individual actions, identifies collaborating crews, and infers site-level activities on construction sites. We model workers as nodes in a graph and combine GNN with self-attention to fuse visual and spatial cues, achieving an overall F1 score of <strong>70.31%</strong> on rebar, formwork, and concrete operations.
           </div>
         </div>
       </div>
